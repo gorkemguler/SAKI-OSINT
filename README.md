@@ -39,10 +39,7 @@ HTTPS_PROXY = https://your_proxy_ip:port
 ```
 
 ### Contributing
-Please use the GitHub repository for bug reports, feature requests, or contributions.  
-
-**Contributors:**  
-- Burçem Güloğlu  
+Please use the GitHub repository for bug reports, feature requests, or contributions.   
 
 ### License
 Licensed under the MIT License. See `LICENSE` for details.  
